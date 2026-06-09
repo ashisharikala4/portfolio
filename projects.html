@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Ashish Arikala</title>
+  <meta name="description" content="Projects by Ashish Arikala including AI Health Assistant and Smart Food Donation Platform.">
+  <meta name="keywords" content="projects, portfolio, AI, ML, web development">
+  <meta property="og:title" content="Projects — Ashish Arikala">
+  <meta property="og:description" content="Portfolio projects showcasing web and machine learning work.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="brand" href="index.html">Ashish Arikala</a>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main container" role="main">
+    <h1>Projects</h1>
+
+    <section aria-labelledby="projects-list" class="projects-grid">
+      <h2 id="projects-list" class="sr-only">Project list</h2>
+
+      <article class="project card" aria-labelledby="p1-title">
+        <header>
+          <h3 id="p1-title">AI Health Assistant</h3>
+          <p class="muted">Aug 2025 — Oct 2025</p>
+        </header>
+        <p>Medical guidance assistant using ML models to analyze symptoms and provide recommendations through a conversational UI.</p>
+        <ul class="simple-list">
+          <li>Model achieved 88% validation accuracy on the test set.</li>
+          <li>Built frontend in React.js and backend with Supabase and PostgreSQL.</li>
+        </ul>
+      </article>
+
+      <article class="project card" aria-labelledby="p2-title">
+        <header>
+          <h3 id="p2-title">Smart Food Donation Platform</h3>
+          <p class="muted">Jan 2026 — Mar 2026</p>
+        </header>
+        <p>Platform to connect restaurants, donors and NGOs with real-time donation tracking and optimized delivery routing.</p>
+        <ul class="simple-list">
+          <li>Implemented location-based matching and delivery optimization.</li>
+          <li>Backend built with Node.js and MongoDB, deployed to GCP.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2026 Ashish Arikala</p>
+    </div>
+  </footer>
+</body>
+</html>
